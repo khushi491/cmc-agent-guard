@@ -1,0 +1,54 @@
+{
+  "recordedAt": "2026-12-08T12:49:03.989Z",
+  "mode": "keyless",
+  "baseUrl": "https://pro-api.coinmarketcap.com/public-api",
+  "request": {
+    "method": "GET",
+    "path": "/v3/cryptocurrency/quotes/latest",
+    "query": {
+      "symbol": "BTC,ETH",
+      "convert": "USD"
+    }
+  },
+  "httpStatus": 200,
+  "note": "The API key is not written to this file.",
+  "response": {
+    "status": {
+      "timestamp": "2026-12-08T12:49:03.978Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 3,
+      "credit_count": 1
+    },
+    "selected": [
+      {
+        "id": 1,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "slug": "bitcoin",
+        "cmcRank": 1,
+        "convert": "USD",
+        "price": 47695.38928213833,
+        "percentChange24h": 1.862196487915,
+        "marketCap": 959627655202.427,
+        "volume24h": 34271174851.03165,
+        "lastUpdated": "2026-12-08T12:48:04.000Z",
+        "pricedMatchCount": 9
+      },
+      {
+        "id": 1027,
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "cmcRank": 2,
+        "convert": "USD",
+        "price": 1452.0640250517392,
+        "percentChange24h": -0.639223316379,
+        "marketCap": 177565855842.553,
+        "volume24h": 11674371441.841942,
+        "lastUpdated": "2026-12-08T12:48:04.000Z",
+        "pricedMatchCount": 2
+      }
+    ]
+  }
+}

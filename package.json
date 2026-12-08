@@ -1,0 +1,44 @@
+{
+  "name": "cmc-agent-guard",
+  "version": "1.0.0",
+  "description": "MCP server and spending guard that checks crypto payments against live CoinMarketCap data.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Khushi Parmar",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "cmc-agent-guard": "./dist/server.js"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "demo": "tsx src/demo.ts",
+    "proof": "tsx src/proof.ts",
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/node": "^22.19.1",
+    "eslint": "^9.39.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.48.1",
+    "vitest": "^4.0.15"
+  }
+}

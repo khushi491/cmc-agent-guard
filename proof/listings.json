@@ -1,0 +1,72 @@
+{
+  "recordedAt": "2026-12-08T12:49:04.018Z",
+  "mode": "keyless",
+  "baseUrl": "https://pro-api.coinmarketcap.com/public-api",
+  "request": {
+    "method": "GET",
+    "path": "/v3/cryptocurrency/listings/latest",
+    "query": {
+      "start": "1",
+      "limit": "5",
+      "convert": "USD"
+    }
+  },
+  "httpStatus": 200,
+  "note": "The API key is not written to this file.",
+  "response": {
+    "status": {
+      "timestamp": "2026-12-08T12:49:04.013Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 7,
+      "credit_count": 1
+    },
+    "listings": [
+      {
+        "id": 1,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "cmcRank": 1,
+        "price": 47691.04971620023,
+        "percentChange24h": 1.897841033619,
+        "marketCap": 959540343461.22
+      },
+      {
+        "id": 1027,
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "cmcRank": 2,
+        "price": 1452.0723707419224,
+        "percentChange24h": -0.503566562591,
+        "marketCap": 177566876396.46414
+      },
+      {
+        "id": 825,
+        "name": "Tether USDt",
+        "symbol": "USDT",
+        "cmcRank": 3,
+        "price": 0.9995559292992933,
+        "percentChange24h": 0.004390606733,
+        "marketCap": 171816983206.46106
+      },
+      {
+        "id": 3408,
+        "name": "USDC",
+        "symbol": "USDC",
+        "cmcRank": 4,
+        "price": 0.9999805603222711,
+        "percentChange24h": 0.017315106838,
+        "marketCap": 69486318121.58691
+      },
+      {
+        "id": 1839,
+        "name": "BNB",
+        "symbol": "BNB",
+        "cmcRank": 5,
+        "price": 448.20880379537147,
+        "percentChange24h": -0.427295580875,
+        "marketCap": 58943460593.6509
+      }
+    ]
+  }
+}
