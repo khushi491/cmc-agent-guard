@@ -1,0 +1,34 @@
+{
+  "recordedAt": "2026-12-08T12:49:04.039Z",
+  "mode": "keyless",
+  "baseUrl": "https://pro-api.coinmarketcap.com/public-api",
+  "request": {
+    "method": "GET",
+    "path": "/v1/global-metrics/quotes/latest",
+    "query": {
+      "convert": "USD"
+    }
+  },
+  "httpStatus": 200,
+  "note": "The API key is not written to this file.",
+  "response": {
+    "status": {
+      "timestamp": "2026-12-08T12:49:04.034Z",
+      "error_code": 0,
+      "error_message": null,
+      "elapsed": 2,
+      "credit_count": 1,
+      "notice": null
+    },
+    "data": {
+      "convert": "USD",
+      "btcDominance": 55.419652664579,
+      "ethDominance": 10.252606810104,
+      "activeCryptocurrencies": 7762,
+      "activeExchanges": 989,
+      "totalMarketCap": 1732821916487.669,
+      "totalVolume24h": 75534172920.46,
+      "lastUpdated": "2026-12-08T12:46:59.999Z"
+    }
+  }
+}

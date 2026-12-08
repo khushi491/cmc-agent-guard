@@ -1,0 +1,26 @@
+{
+  "recordedAt": "2026-12-08T12:49:04.060Z",
+  "mode": "keyless",
+  "baseUrl": "https://pro-api.coinmarketcap.com/public-api",
+  "request": {
+    "method": "GET",
+    "path": "/v3/fear-and-greed/latest",
+    "query": {}
+  },
+  "httpStatus": 200,
+  "note": "The API key is not written to this file.",
+  "response": {
+    "status": {
+      "timestamp": "2026-12-08T12:49:04.056Z",
+      "error_code": "0",
+      "error_message": "",
+      "elapsed": 2,
+      "credit_count": 1
+    },
+    "data": {
+      "value": 4,
+      "classification": "Extreme fear",
+      "updateTime": "2026-12-08T12:38:10.025Z"
+    }
+  }
+}
